@@ -34,6 +34,10 @@ Desenvolver uma aplicação Web completa, aplicando práticas de organização d
 - Relatórios diário e mensal: quantitativos, tempo médio, relatório detalhado e relatório de auditoria.
 - Tratamento de concorrência entre guichês e comportamento do frontend diante de falhas do backend.
 
+## Vídeo de apresentação
+
+Apresentação do projeto (até 1 minuto): [apresentacao.mp4](apresentacao.mp4)
+
 ## Tecnologias utilizadas
 
 | Camada | Tecnologia |
@@ -277,7 +281,8 @@ O enunciado deixa alguns pontos em aberto. As decisões tomadas até aqui:
 
 | Nome | Matrícula | Papel |
 |---|---|---|
-| Rodrigo Lucas Ferreira | 01811731 | Scrum Master, Documentador, Desenvolvedor e Testador |
+| Rodrigo Lucas Ferreira | 01811731 | Scrum Master e Desenvolvedor
+| Joaquim Murilo Gonçalves de Carvalho | 01864911 |  Documentador, e Testador|
 
 ## Branches
 
